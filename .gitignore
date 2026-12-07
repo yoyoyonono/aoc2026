@@ -1,4 +1,4 @@
-test_input.txt
-input.txt
+*input.txt
+out.txt
 .direnv/
 guillotine/
