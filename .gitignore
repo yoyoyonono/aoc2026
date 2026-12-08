@@ -1,4 +1,4 @@
 *input.txt
-out.txt
+out*.txt
 .direnv/
 guillotine/
